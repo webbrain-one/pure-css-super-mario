@@ -1,7 +1,11 @@
+
+
 Pure CSS Super Mario
 ====================
 
 This is the transferred source of a little sideproject I did in 2010. I initially did this without any CSS preprocessor and eventually updated it to LESS in 2013.
+
+Supported Browsers: Safari 5+, Google Chrome 14+.
 
 
 ## Demo
